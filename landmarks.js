@@ -1,0 +1,73 @@
+export const FRONT_LM = [
+  { id: 'tr',   n: 1,  label: 'Trichion',       abbr: 'Tr',  grp: 'Vertical',   col: '#E8C96D', hint: 'Top of hairline — center of forehead' },
+  { id: 'g',    n: 2,  label: 'Glabella',        abbr: 'G',   grp: 'Vertical',   col: '#E8C96D', hint: 'Most prominent midline point between eyebrows' },
+  { id: 'n',    n: 3,  label: 'Nasion',           abbr: 'N',   grp: 'Vertical',   col: '#E8C96D', hint: 'Deepest indent at the very top of the nose bridge' },
+  { id: 'sn',   n: 4,  label: 'Subnasale',        abbr: 'Sn',  grp: 'Vertical',   col: '#E8C96D', hint: 'Where the base of the nose column meets the upper lip' },
+  { id: 'st',   n: 5,  label: 'Stomion',          abbr: 'St',  grp: 'Vertical',   col: '#E8C96D', hint: 'Where the lips meet at center (lips relaxed, closed)' },
+  { id: 'pg',   n: 6,  label: 'Pogonion',         abbr: 'Pg',  grp: 'Vertical',   col: '#E8C96D', hint: 'Most forward-protruding point of the chin' },
+  { id: 'me',   n: 7,  label: 'Menton',           abbr: 'Me',  grp: 'Vertical',   col: '#E8C96D', hint: 'Absolute lowest point of the chin' },
+  { id: 'zy_l', n: 8,  label: 'Left Zygion',      abbr: 'ZyL', grp: 'Width',      col: '#7EC8E3', hint: 'Widest lateral point of the LEFT cheekbone arch' },
+  { id: 'zy_r', n: 9,  label: 'Right Zygion',     abbr: 'ZyR', grp: 'Width',      col: '#7EC8E3', hint: 'Widest lateral point of the RIGHT cheekbone arch' },
+  { id: 'go_l', n: 10, label: 'Left Gonion',      abbr: 'GoL', grp: 'Width',      col: '#B8A8E8', hint: 'Outermost point of the LEFT jaw angle (corner of jaw)' },
+  { id: 'go_r', n: 11, label: 'Right Gonion',     abbr: 'GoR', grp: 'Width',      col: '#B8A8E8', hint: 'Outermost point of the RIGHT jaw angle (corner of jaw)' },
+  { id: 'en_l', n: 12, label: 'Left Inner Eye',   abbr: 'EnL', grp: 'Eyes',       col: '#A8E8C9', hint: 'Inner corner (lacrimal caruncle) of the LEFT eye' },
+  { id: 'en_r', n: 13, label: 'Right Inner Eye',  abbr: 'EnR', grp: 'Eyes',       col: '#A8E8C9', hint: 'Inner corner (lacrimal caruncle) of the RIGHT eye' },
+  { id: 'ex_l', n: 14, label: 'Left Outer Eye',   abbr: 'ExL', grp: 'Eyes',       col: '#A8E8C9', hint: 'Outer lateral corner of the LEFT eye' },
+  { id: 'ex_r', n: 15, label: 'Right Outer Eye',  abbr: 'ExR', grp: 'Eyes',       col: '#A8E8C9', hint: 'Outer lateral corner of the RIGHT eye' },
+  { id: 'p_l',  n: 16, label: 'Left Pupil',       abbr: 'PL',  grp: 'Eyes',       col: '#A8C8E8', hint: 'Dead center of the LEFT pupil' },
+  { id: 'p_r',  n: 17, label: 'Right Pupil',      abbr: 'PR',  grp: 'Eyes',       col: '#A8C8E8', hint: 'Dead center of the RIGHT pupil' },
+  { id: 'al_l', n: 18, label: 'Left Alare',       abbr: 'AlL', grp: 'Nose/Mouth', col: '#F0B87A', hint: 'Most outward point of the LEFT nostril wing' },
+  { id: 'al_r', n: 19, label: 'Right Alare',      abbr: 'AlR', grp: 'Nose/Mouth', col: '#F0B87A', hint: 'Most outward point of the RIGHT nostril wing' },
+  { id: 'ch_l', n: 20, label: 'Left Cheilion',    abbr: 'ChL', grp: 'Nose/Mouth', col: '#F0B87A', hint: 'LEFT corner where the lips end' },
+  { id: 'ch_r', n: 21, label: 'Right Cheilion',   abbr: 'ChR', grp: 'Nose/Mouth', col: '#F0B87A', hint: 'RIGHT corner where the lips end' },
+];
+
+export const SIDE_LM = [
+  { id: 's_po',  n: 1, label: 'Porion',        abbr: 'Po',  grp: 'Frankfort', col: '#E8C96D', hint: 'Top of the ear canal opening — used for Frankfort alignment' },
+  { id: 's_or',  n: 2, label: 'Orbitale',      abbr: 'Or',  grp: 'Frankfort', col: '#E8C96D', hint: 'Lowest point on the lower orbital rim (bottom of eye socket)' },
+  { id: 's_n',   n: 3, label: 'Nasion',         abbr: 'N',   grp: 'Profile',  col: '#7EC8E3', hint: 'Bridge of nose — deepest indentation from side view' },
+  { id: 's_prn', n: 4, label: 'Pronasale',      abbr: 'Prn', grp: 'Profile',  col: '#7EC8E3', hint: 'Most forward-protruding tip of the nose' },
+  { id: 's_sn',  n: 5, label: 'Subnasale',      abbr: 'Sn',  grp: 'Profile',  col: '#A8E8C9', hint: 'Base of the nose column — where columella meets upper lip' },
+  { id: 's_ls',  n: 6, label: 'Labrale Sup.',   abbr: 'Ls',  grp: 'Profile',  col: '#F0B87A', hint: 'Most forward point of the upper lip border' },
+  { id: 's_li',  n: 7, label: 'Labrale Inf.',   abbr: 'Li',  grp: 'Profile',  col: '#F0B87A', hint: 'Most forward point of the lower lip border' },
+  { id: 's_pg',  n: 8, label: 'Pogonion',       abbr: 'Pg',  grp: 'Profile',  col: '#B8A8E8', hint: 'Most forward point of the chin from side view' },
+  { id: 's_me',  n: 9, label: 'Menton',         abbr: 'Me',  grp: 'Profile',  col: '#B8A8E8', hint: 'Lowest point of the chin from side view' },
+];
+
+// Guide positions for the front face SVG diagram
+export const FRONT_GUIDE_POS = {
+  tr:   { x: 100, y: 14 },
+  g:    { x: 100, y: 56 },
+  n:    { x: 100, y: 72 },
+  sn:   { x: 100, y: 122 },
+  st:   { x: 100, y: 138 },
+  pg:   { x: 100, y: 157 },
+  me:   { x: 100, y: 178 },
+  zy_l: { x: 26,  y: 98  },
+  zy_r: { x: 174, y: 98  },
+  go_l: { x: 38,  y: 156 },
+  go_r: { x: 162, y: 156 },
+  en_l: { x: 72,  y: 80  },
+  en_r: { x: 128, y: 80  },
+  ex_l: { x: 52,  y: 80  },
+  ex_r: { x: 148, y: 80  },
+  p_l:  { x: 62,  y: 80  },
+  p_r:  { x: 138, y: 80  },
+  al_l: { x: 88,  y: 120 },
+  al_r: { x: 112, y: 120 },
+  ch_l: { x: 80,  y: 138 },
+  ch_r: { x: 120, y: 138 },
+};
+
+// Guide positions for side face SVG
+export const SIDE_GUIDE_POS = {
+  s_po:  { x: 163, y: 94  },
+  s_or:  { x: 113, y: 84  },
+  s_n:   { x: 90,  y: 68  },
+  s_prn: { x: 62,  y: 108 },
+  s_sn:  { x: 72,  y: 126 },
+  s_ls:  { x: 78,  y: 138 },
+  s_li:  { x: 80,  y: 150 },
+  s_pg:  { x: 76,  y: 164 },
+  s_me:  { x: 86,  y: 180 },
+};
